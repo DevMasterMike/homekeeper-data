@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-27T13:27:34+00:00",
+ "generatedAt": "2026-12-31T14:38:46+00:00",
  "recalls": [
   {
    "campaignNumber": "26C006000",
@@ -53,9 +53,9 @@
   {
    "campaignNumber": "26C006000",
    "brand": "BRITAX",
-   "model": "B-SAFE GEN 2 FLEXFIT PLUS",
+   "model": "B-SAFE GEN 2 FLEXFIT",
    "manufacturedFrom": "2020-12-28",
-   "manufacturedTo": "2023-05-10",
+   "manufacturedTo": "2023-04-25",
    "defect": "Britax Child Safety, Inc. (Britax) is recalling certain B-Safe Gen 2, B-Safe Gen 2 Flexfit, B-Safe Gen 2 Flexfit Plus, B-Safe 35,  B-Safe Ultra, and Endeavours child seats. Please refer to Britax's recall report for the specific models. A screw in the child seat carrying handle may come loose, causing the handle to partially detach.",
    "consequence": "A child may fall after a partial detachment, increasing the risk of injury.",
    "remedy": "Britax will mail owners retention clips with installation instructions, free of charge. Owner notification letters were mailed September 30, 2026. Owners may contact Britax customer service at 888-427-4829.",
@@ -65,9 +65,9 @@
   {
    "campaignNumber": "26C006000",
    "brand": "BRITAX",
-   "model": "B-SAFE GEN 2 FLEXFIT",
+   "model": "B-SAFE GEN 2 FLEXFIT PLUS",
    "manufacturedFrom": "2020-12-28",
-   "manufacturedTo": "2023-04-25",
+   "manufacturedTo": "2023-05-10",
    "defect": "Britax Child Safety, Inc. (Britax) is recalling certain B-Safe Gen 2, B-Safe Gen 2 Flexfit, B-Safe Gen 2 Flexfit Plus, B-Safe 35,  B-Safe Ultra, and Endeavours child seats. Please refer to Britax's recall report for the specific models. A screw in the child seat carrying handle may come loose, causing the handle to partially detach.",
    "consequence": "A child may fall after a partial detachment, increasing the risk of injury.",
    "remedy": "Britax will mail owners retention clips with installation instructions, free of charge. Owner notification letters were mailed September 30, 2026. Owners may contact Britax customer service at 888-427-4829.",
@@ -215,7 +215,7 @@
    "defect": "Chicco USA, Inc. (Chicco) is recalling certain MyFit Zip Air Harness and Booster child restraint seats (CRS) with model numbers 07079561970070 and 04079561190070.  In certain configurations, the child seat may allow excessive chest movement in a crash.  As such, these child seats fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 213, \"Child Restraint Systems.\"",
    "consequence": "A child seat that fails to properly restrain a child increases the risk of injury in a crash.",
    "remedy": "Chicco will mail owners a remedy kit and installation instructions, free of charge. Owner notification letters were mailed July 17, 2025.  Owners may contact Chicco's customer service at 1-877-424-4226.",
-   "recallDate": "2025-04-09",
+   "recallDate": "2025-03-27",
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25C005000"
   },
   {
